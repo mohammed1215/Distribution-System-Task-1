@@ -27,7 +27,7 @@ class Message {
 
     @Override
     public String toString(){
-        return "From " + sender + " To " + receiver + " message: " + message;
+        return "From " + sender + ": " + message;
     }
 }
 
@@ -231,7 +231,7 @@ public class ChatSystem {
     }   
 
     private void showReceivedMessages(String username){
-        System.out.println("\n----- Received Messages ----");
+        System.out.println( "\n----- "+ username + " Received Messages ----");
 
         // print the messages
         for(int i = 0;i< messages.size(); i++){
